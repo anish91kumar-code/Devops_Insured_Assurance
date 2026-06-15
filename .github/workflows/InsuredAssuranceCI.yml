@@ -1,17 +1,17 @@
 name : InsuredAssurance CI Pipeline
 
-on:
-push:
-  branches:
+on :
+push :
+  branches :
     - '*'
 pull :
-   branches: 
+   branches : 
     - '*'
-workflow_dispatch:
+workflow_dispatch :
 
-jobs: 
-  build: 
-    runs-on: ubuntu-latest
+jobs : 
+  build : 
+    runs-on : ubuntu-latest
     
 steps:
 - name: checkout code
